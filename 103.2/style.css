@@ -7,7 +7,7 @@
 }
 .child {
 	box-sizing: border-box;
-	width: 33%;
+	width: 50%;
 	height: 100px;
 	border: 1px solid green;
 }
