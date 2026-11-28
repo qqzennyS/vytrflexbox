@@ -5,6 +5,5 @@
 	border: 1px solid red;
 }
 .child {
-	flex-shrink: 0.5;
-	flex-grow: 1;
+	flex: 1 0.5;
 }
