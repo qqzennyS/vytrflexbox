@@ -1,0 +1,18 @@
+.child:nth-child(3n) {
+	margin-right: 0;
+}
+.child {
+	box-sizing: border-box;
+	width: 100px;
+	height: 100px;
+	margin-right: 20px;
+	margin-bottom: 20px;
+	border: 1px solid green;
+}
+
+.parent {
+	display: flex;
+	flex-wrap: wrap;
+	width: 400px;
+	border: 1px solid red;
+}
