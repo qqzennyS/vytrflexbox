@@ -13,6 +13,6 @@
     box-sizing: border-box;
 	margin-right: 30px;
 	margin-bottom: 30px;
-    width: calc(100% / 4 - 30px * 3 / 4); 
+	width: calc(100% / 4 - 30px * 3 / 4); 
 	border: 1px solid green;
 }
