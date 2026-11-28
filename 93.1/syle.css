@@ -1,0 +1,15 @@
+.parent{
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    height: 200px;
+    border: 1px solid red;
+}
+.child{
+    border: 1px solid green;
+    width: 100px;
+}
+.child2{
+    border: 1px solid green;
+    width: 150px;
+}
