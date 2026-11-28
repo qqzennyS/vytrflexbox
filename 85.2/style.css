@@ -8,4 +8,5 @@
 .child{
     border: 1px solid green;
     flex-basis: 100px;
+    width: 200px;
 }
