@@ -1,4 +1,4 @@
-.child:nth-child(2n) {
+.child:nth-child(3n) {
 	margin-right: 0;
 }
 .child {
@@ -6,12 +6,13 @@
 	width: 100px;
 	height: 100px;
 	margin-right: 20px;
-    margin-bottom: 20px;
+	margin-bottom: 20px;
 	border: 1px solid green;
 }
-.parent{
- 	display: flex;
+
+.parent {
+	display: flex;
 	flex-wrap: wrap;
-	width: 320px;
+	width: 400px;
 	border: 1px solid red;
 }
