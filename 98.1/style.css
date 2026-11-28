@@ -5,8 +5,9 @@
 	border: 1px solid red;
 }
 .child {
-	height: 50px;
-	border: 1px solid green;
+	flex-basis: 100px;
+	flex-grow: 1;
+	flex-shrink: 2;
 }
 .elem1 {
 	width: 100px; 
