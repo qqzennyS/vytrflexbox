@@ -1,22 +1,46 @@
 .parent {
     display: flex;
-	width: 500px;
-	height: 200px;
+	width: 300px;
+	height: 300px;
 	border: 1px solid red;
 }
 .child {
-	height: 50px;
+	height: 100px;
 	border: 1px solid green;
 }
 .elem1 {
-	width: 200px;
-	flex-grow: 3;
+	width: 100px;
 }
 .elem2 {
-	width: 200px;
-	flex-grow: 2;
+	width: 100px;
 }
 .elem3 {
 	width: 100px;
-	flex-grow: 1;
+}
+.elem4 {
+	width: 100px;
+}
+.elem5 {
+	width: 100px;
+}
+.elem6 {
+	width: 100px;
+}
+.elem7 {
+	width: 100px;
+}
+.elem8 {
+	width: 100px;
+}
+.elem9 {
+	width: 100px;
+}
+.elem10 {
+	width: 100px;
+}
+.elem11 {
+	width: 100px;
+}
+.elem12 {
+	width: 100px;
 }
